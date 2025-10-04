@@ -111,17 +111,29 @@ sudo hping3 -S -p 80 --flood <target-ip>
 
 ### 📂 Project Structure
 nids/
+
 ├── include/
+
 │   ├── detection_engine.h     # Detection logic header
+
 │   ├── logger.h               # Logger class header
+
 │   └── packet_parser.h        # Packet parsing context
+
 ├── src/
+
 │   ├── detection_engine.cpp   # SYN flood & port scan detection
+
 │   ├── logger.cpp             # Console & file logging
+
 │   ├── packet_parser.cpp      # Ethernet/IP/TCP parsing
+
 │   └── main.cpp               # Entry point, interface selection, capture loop
+
 ├── CMakeLists.txt             # Build configuration
+
 └── logs/
+
     └── alerts.log             # Output logs
 
 ---
